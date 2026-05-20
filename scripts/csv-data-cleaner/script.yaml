@@ -1,0 +1,16 @@
+description: "Read a CSV from /workspace, drop blank rows + trim whitespace, write the cleaned copy."
+entry_point: main.py
+runtime: python3.12
+callback_manager: true
+
+variables:
+  - name: INPUT_PATH
+    type: string
+    description: "Workspace-relative path to the source CSV."
+    default: "inputs/raw.csv"
+  - name: OUTPUT_NAME
+    type: string
+    description: "Filename (no path) written under the per-task output dir."
+    default: "cleaned.csv"
+
+dependencies: []

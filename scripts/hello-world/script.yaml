@@ -1,0 +1,12 @@
+description: "Minimal starter script demonstrating the mini-project layout."
+entry_point: main.py
+runtime: python3.12
+callback_manager: true
+
+variables:
+  - name: GREETING
+    type: string
+    description: "What the script prints / notifies."
+    default: "Hello from a Cubicle script"
+
+dependencies: []

@@ -1,0 +1,22 @@
+# Python bytecode / build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Per-script local state (created by the Runner; never committed)
+scripts/*/.deps/
+scripts/*/.outbox/
+scripts/*/.progress.json
+scripts/*/.secrets.json
+scripts/*/variables.json
+scripts/*/executions/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

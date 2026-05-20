@@ -1,0 +1,20 @@
+description: "Fetch a URL, send the body to OpenAI Chat for a one-paragraph summary."
+entry_point: main.py
+runtime: python3.12
+callback_manager: true
+
+variables:
+  - name: URL
+    type: string
+    description: "Page to summarise. Must be a publicly reachable HTTP(S) URL."
+  - name: OPENAI_API_KEY
+    type: string
+    is_secret: true
+    description: "OpenAI API key. Bind to Office Secret OPENAI_API_KEY in the Variables UI."
+  - name: MODEL
+    type: string
+    description: "Chat completion model."
+    default: "gpt-4o-mini"
+
+dependencies:
+  - requests>=2.31,<3.0

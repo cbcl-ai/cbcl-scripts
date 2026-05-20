@@ -1,0 +1,21 @@
+description: "Post a message to a Slack channel via the Slack Web API."
+entry_point: main.py
+runtime: python3.12
+callback_manager: true
+
+variables:
+  - name: SLACK_BOT_TOKEN
+    type: string
+    is_secret: true
+    description: "Slack bot token (xoxb-...). Bind to Office Secret SLACK_BOT_TOKEN."
+  - name: CHANNEL
+    type: string
+    description: "Channel ID or name (e.g. #general or C01234567)."
+    default: "#general"
+  - name: MESSAGE
+    type: string
+    description: "Message text. Slack mrkdwn syntax supported."
+    default: "Hello from Cubicle."
+
+dependencies:
+  - requests>=2.31,<3.0
